@@ -176,16 +176,6 @@ function EnreRputeDispo(){
 function AfficherLivres_Emp_Abonne(){
     let livreAbonne=Number(prompt("Entrer id de abonneé dans cette bibliothéque : "));
 
-    let emptAbonne=Emprunt.filter(ele=>ele.abonneId===livreAbonne)
-
-   
-   let res= emptAbonne.map(el=>{
-
-        return Livres.find(livre=>livre.id===el.id_livre)
-    })
-   
-
-    console.table( res)
 }
 
 
